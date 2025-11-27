@@ -1,0 +1,112 @@
+/* --- Home Section Styles (Layout) --- */
+.hero {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.hero-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 20px 0;
+    border: 1px solid #ddd; /* Wireframe style box */
+}
+
+.explore-btn { /* Style for the Explore Players button */
+    padding: 10px 20px;
+    background-color: #008000; /* Green button */
+    color: black;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.explore-btn.hero-btn {
+    align-self: flex-start;
+    margin-left: 20px;
+
+}
+
+.hero-image-placeholder {
+    flex: 2;
+    background-color: #f0f0f0;
+    min-height: 300px; /* Large placeholder box */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ddd;
+    overflow: hidden; 
+}
+
+.hero-image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit:cover; /* Ensures the image covers the area */
+}
+
+
+/* --- LATEST NEWS & UPDATES STYLES --- */
+.update-card {
+    background-color: lightblue;
+    min-height: 200px;
+    border: 1px solid #ddd;
+    display: flex; /* Enables flexbox layout */
+    flex-direction: column; /* Stacks image and text vertically */
+    align-items: normal;
+    justify-content: flex-start; 
+    padding: 40px;
+    padding-top: 20px;
+    text-align: center;
+    font-weight: bolder;
+}
+
+.update-card img {
+    max-width: 100%;
+    height: 150px; /* Fixed height for consistent card appearance */
+    object-fit: cover; /* Crops/scales image to fill the space */
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.update-card p {
+    font-size: 14px;
+    color:black;
+    line-height: 1.3;
+}
+
+/* --- FEATURED PLAYER HIGHLIGHTS STYLES --- */
+.player-highlight-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.player-highlight-card .player-image-placeholder {
+    width: 100%;
+    height: 250px;
+    background-color: #f0f0f0;
+    border: 1px solid #ddd;
+    overflow: hidden; 
+}
+
+/* Rule to make the image fill the player placeholder area */
+.player-image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the player image covers the card area */
+}
+
+.profile-btn {
+    padding: 8px 15px;
+    background-color: #008000;
+    color: floralwhite;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    width: 80%;
+}

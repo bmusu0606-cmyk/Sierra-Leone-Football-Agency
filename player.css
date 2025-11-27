@@ -1,0 +1,79 @@
+/* --- Players Page Specific Styles (Add/Modify this in styles.css) --- */
+
+/* Style for the main player listings grid */
+.player-grid {
+    display: grid;
+    /* Responsive grid layout: creates columns minimum 200px wide */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+    gap: 20px;
+}
+.player-card {
+    background-color: #f0f0f0; 
+    min-height: 250px; 
+    border: 1px solid #ddd;
+    overflow: hidden; /* Crucial to keep the image contained */
+    /* Removed display: flex properties to allow the image to take over */
+}
+
+/* NEW RULE: Ensures the image fills the entire card container */
+.player-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Scales and crops the image to cover the card area */
+    display: block; /* Removes any potential spacing issues */
+}
+/* --- 1. Player Header Image --- */
+.player-header-image {
+    background-color: #f0f0f0;
+    min-height: 250px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    overflow: hidden;
+}
+.player-header-image img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; /* Ensures the image fills the banner area */
+}
+
+/* --- 2. Search Bar Component --- */
+.search-bar-container {
+    display: flex; /* Uses Flexbox for horizontal alignment */
+    align-items: center;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    padding: 5px;
+    margin-bottom: 30px;
+}
+.search-bar-container input {
+    flex-grow: 1; /* Makes the input field expand to fill available space */
+    padding: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+.search-bar-container .all-button {
+    background-color: #ccc;
+    padding: 10px 15px;
+    color: #333;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* --- 3. Player Grid --- */
+.player-grid {
+    display: grid;
+    /* Responsive grid layout: creates columns minimum 200px wide */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+    gap: 20px;
+}
+.player-card {
+    background-color: #f0f0f0; 
+    min-height: 250px; /* Defines the size of the placeholder card */
+    border: 1px solid #ddd;
+    /* Center placeholder text/image if any */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
